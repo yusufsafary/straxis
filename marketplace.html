@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marketplace · Straxis</title><meta name="description" content="Straxis MCP tool catalog for Ink agents: Launch Rehearsal, Pool Audit, Holder Snapshot, Sniper Check, Exit Reality, Clone Shield.">
+<link rel="canonical" href="https://straxis.xyz/marketplace">
+<link rel="icon" href="/img/logo.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Straxis">
+<meta property="og:title" content="Marketplace · Straxis"><meta property="og:description" content="Straxis MCP tool catalog for Ink agents: Launch Rehearsal, Pool Audit, Holder Snapshot, Sniper Check, Exit Reality, Clone Shield.">
+<meta property="og:url" content="https://straxis.xyz/marketplace"><meta property="og:image" content="https://straxis.xyz/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/css/style-v1.css">
+</head><body>
+<header><div class="wrap"><div class="hbar">
+<a class="logo" href="/"><img src="/img/logo.svg" width="34" height="34" alt="Straxis axis mark"><span>straxis<i>.</i></span></a>
+<nav class="main"><a href="/marketplace">MARKETPLACE</a><a href="/liquidity">LIQUIDITY MAP</a><a href="/developers">DEVELOPERS</a><a href="/access">ACCESS NFT</a><a href="/docs">DOCS</a></nav>
+<div style="display:flex;gap:10px;align-items:center"><a class="cta" href="/developers">Connect agent</a>
+<button class="burger" aria-label="Open menu"><span></span><span></span><span></span></button></div>
+</div><nav class="mnav"><a href="/marketplace">MARKETPLACE</a><a href="/liquidity">LIQUIDITY MAP</a><a href="/developers">DEVELOPERS</a><a href="/access">ACCESS NFT</a><a href="/docs">DOCS</a><a href="/economics">ECONOMICS</a><a href="/whitepaper">WHITEPAPER</a><a href="/about">ABOUT</a></nav>
+</div></header>
+
+<main class="wrap"><div class="prose" style="max-width:none">
+<p class="kick">Marketplace</p><h1>Every Ink tool.<br><span>One stack.</span></h1>
+<p style="max-width:720px">Search, filter, stack tools, copy MCP config. Paid routing opens in stages after developer review tooling ships.</p>
+</div><section style="padding-top:10px">
+<div class="tools">
+<input class="search" id="toolSearch" type="search" placeholder="Search tools, e.g. sniper" aria-label="Search tools">
+<button class="chip on" data-filter="all" type="button">ALL</button>
+<button class="chip" data-filter="launch" type="button">LAUNCH</button>
+<button class="chip" data-filter="liquidity" type="button">LIQUIDITY</button>
+<button class="chip" data-filter="data" type="button">DATA</button>
+<button class="chip" data-filter="nft" type="button">NFT</button>
+</div>
+<div class="grid c4"><article class="card reveal" data-tool="Launch Rehearsal" data-cat="launch">
+<small>Flagship</small><h3>Launch Rehearsal</h3><p>Sniper exposure, liquidity depth, holder spread, pool risk, rehearsed before real launch.</p>
+<div class="foot"><span>per result · <b>developer-priced</b></span><button class="addbtn" type="button">Add to stack</button></div></article><article class="card reveal" data-tool="Pool Audit" data-cat="liquidity">
+<small>Liquidity</small><h3>Pool Audit</h3><p>Depth, slippage curve, LP concentration, exit route scoring in one call.</p>
+<div class="foot"><span>per result · <b>developer-priced</b></span><button class="addbtn" type="button">Add to stack</button></div></article><article class="card reveal" data-tool="Holder Snapshot" data-cat="data">
+<small>Data</small><h3>Holder Snapshot</h3><p>Allowlist-ready holder snapshots with merkle root output for drops.</p>
+<div class="foot"><span>per result · <b>developer-priced</b></span><button class="addbtn" type="button">Add to stack</button></div></article><article class="card reveal" data-tool="Sniper Check" data-cat="launch">
+<small>Launch</small><h3>Sniper Check</h3><p>Wallet cluster scan across fresh launches, bot pattern flags, entry timing.</p>
+<div class="foot"><span>per result · <b>developer-priced</b></span><button class="addbtn" type="button">Add to stack</button></div></article><article class="card reveal" data-tool="Exit Reality" data-cat="liquidity">
+<small>Liquidity</small><h3>Exit Reality</h3><p>Real sellable depth at size, price impact ladder, route comparison.</p>
+<div class="foot"><span>per result · <b>developer-priced</b></span><button class="addbtn" type="button">Add to stack</button></div></article><article class="card reveal" data-tool="Clone Shield" data-cat="data">
+<small>Data</small><h3>Clone Shield</h3><p>Name, ticker, logo, contract similarity scan across Ink launches.</p>
+<div class="foot"><span>per result · <b>developer-priced</b></span><button class="addbtn" type="button">Add to stack</button></div></article><article class="card reveal" data-tool="Floor Pulse" data-cat="nft">
+<small>NFT</small><h3>Floor Pulse</h3><p>Collection floor velocity, listing pressure, sweep detection for Ink NFTs.</p>
+<div class="foot"><span>per result · <b>developer-priced</b></span><button class="addbtn" type="button">Add to stack</button></div></article><article class="card reveal" data-tool="Verdict Engine" data-cat="data">
+<small>Data</small><h3>Verdict Engine</h3><p>Structured agent verdict with evidence links, risk tags, confidence score.</p>
+<div class="foot"><span>per result · <b>developer-priced</b></span><button class="addbtn" type="button">Add to stack</button></div></article></div>
+<p class="note" id="toolEmpty" style="display:none">No tool matches. Clear search or pick another category.</p>
+<div class="stackbar" id="stackBar"><span>Agent stack · <b id="stackCount">0</b> tools · <span id="stackNames"></span></span>
+<button class="b1" id="copyConfig" type="button" style="padding:13px 22px;font-size:14px">Copy MCP config</button></div>
+<p class="note">Catalog preview. Endpoint and paid routing open in stages; rehearsal simulator below runs fully in browser today. Developer pricing set per tool at listing.</p>
+</section>
+<section>
+<div class="sim reveal" id="rehearsal"><div class="simgrid">
+<div>
+<p class="kick">Flagship · Launch Rehearsal</p>
+<h2 style="font-size:clamp(30px,7vw,44px);letter-spacing:-1.2px;line-height:1.05;margin:12px 0 10px">Rehearse launch before money moves.</h2>
+<p style="color:var(--mut);margin-bottom:26px">Move sliders. Score reacts live across depth, spread, sniper pressure, exit strength.</p>
+<form id="simForm">
+<div class="field"><label>Starting liquidity <output id="outLiq"></output></label>
+<input type="range" id="simLiq" min="0.05" max="10" step="0.05" value="1.2" aria-label="Starting liquidity in ETH"></div>
+<div class="field"><label>Token supply <output id="outSupply"></output></label>
+<input type="range" id="simSupply" min="10" max="10000" step="10" value="1000" aria-label="Token supply in millions"></div>
+<div class="field"><label>Dev buy share <output id="outDev"></output></label>
+<input type="range" id="simDev" min="0" max="15" step="0.1" value="2" aria-label="Dev buy share percent"></div>
+<div class="field"><label>Sniper wallets watching <output id="outSniper"></output></label>
+<input type="range" id="simSniper" min="0" max="60" step="1" value="14" aria-label="Sniper wallets watching"></div>
+<button class="b1" id="runSim" type="button">Run rehearsal →</button>
+</form>
+</div>
+<div>
+<div class="score">
+<div class="ring"><svg width="128" height="128" viewBox="0 0 128 128">
+<circle cx="64" cy="64" r="54" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="10"/>
+<circle id="scoreRing" cx="64" cy="64" r="54" fill="none" stroke="#a3e635" stroke-width="10" stroke-linecap="round"/>
+</svg><div class="num"><b id="scoreNum">0</b><span>SCORE</span></div></div>
+<div class="verdict"><small id="verdictSub">REHEARSAL VERDICT</small><span id="verdictText">Run rehearsal.</span></div>
+</div>
+<div class="bars">
+<div class="bar"><label>Liquidity depth <output></output></label><div class="track"><div class="fill" id="barDepth"></div></div></div>
+<div class="bar"><label>Holder spread <output></output></label><div class="track"><div class="fill" id="barSpread"></div></div></div>
+<div class="bar"><label>Sniper resistance <output></output></label><div class="track"><div class="fill" id="barSniper"></div></div></div>
+<div class="bar"><label>Exit strength <output></output></label><div class="track"><div class="fill" id="barExit"></div></div></div>
+</div>
+<p class="note">Simulation estimate for planning. Full Launch Rehearsal adds live pool reads, wallet clustering, signed execution plan.</p>
+</div>
+</div></div>
+</section></main>
+<footer><div class="wrap">
+<div class="fgrid">
+<div class="fbrand"><a class="logo" href="/"><img src="/img/logo.svg" width="34" height="34" alt="Straxis axis mark"><span>straxis<i>.</i></span></a>
+<p>Outcome-paid MCP marketplace for Ink. Agents pay per proven result, developers earn per completed call.</p></div>
+<div><h4>Project</h4><ul>
+<li><a href="/marketplace">Marketplace</a></li><li><a href="/liquidity">Liquidity Map</a></li>
+<li><a href="/developers">Developers</a></li><li><a href="/access">Access NFT</a></li>
+<li><a href="/economics">Economics</a></li><li><a href="/whitepaper">Whitepaper</a></li></ul></div>
+<div><h4>Legal</h4><ul>
+<li><a href="/about">About</a></li><li><a href="/terms">Terms of Use</a></li>
+<li><a href="/privacy">Privacy Policy</a></li><li><a href="/disclaimer">Disclaimer</a></li>
+<li><a href="/docs">Docs</a></li></ul></div>
+<div><h4>Contracts</h4><ul>
+<li>Network · Ink</li><li>Access NFT · announced before mint</li>
+<li>Escrow · announced before launch</li><li><a href="/llms.txt">llms.txt</a></li>
+<li><a href="/skill.md">Agent skill file</a></li></ul></div>
+</div>
+<div class="fbase"><span>© 2026 Straxis</span><span>straxis.xyz</span><span>Pay per result. Proof before payment.</span></div>
+</div></footer>
+<nav class="bnav"><a href="/" class=""><b>◎</b>Home</a><a href="/marketplace" class="on"><b>⬡</b>Tools</a><a href="/liquidity" class=""><b>◉</b>Map</a><a href="/developers" class=""><b>⌘</b>Build</a><a href="/access" class=""><b>◆</b>Access</a></nav>
+<script src="/js/app-v1.js"></script>
+</body></html>
