@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Developers · Straxis</title><meta name="description" content="List MCP tools on Straxis, earn per proven result on Ink. Manifest builder, sandbox review, outcome payment.">
+<link rel="canonical" href="https://straxis.xyz/developers">
+<link rel="icon" href="/img/logo.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Straxis">
+<meta property="og:title" content="Developers · Straxis"><meta property="og:description" content="List MCP tools on Straxis, earn per proven result on Ink. Manifest builder, sandbox review, outcome payment.">
+<meta property="og:url" content="https://straxis.xyz/developers"><meta property="og:image" content="https://straxis.xyz/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/css/style-v1.css">
+</head><body>
+<header><div class="wrap"><div class="hbar">
+<a class="logo" href="/"><img src="/img/logo.svg" width="34" height="34" alt="Straxis axis mark"><span>straxis<i>.</i></span></a>
+<nav class="main"><a href="/marketplace">MARKETPLACE</a><a href="/liquidity">LIQUIDITY MAP</a><a href="/developers">DEVELOPERS</a><a href="/access">ACCESS NFT</a><a href="/docs">DOCS</a></nav>
+<div style="display:flex;gap:10px;align-items:center"><a class="cta" href="/developers">Connect agent</a>
+<button class="burger" aria-label="Open menu"><span></span><span></span><span></span></button></div>
+</div><nav class="mnav"><a href="/marketplace">MARKETPLACE</a><a href="/liquidity">LIQUIDITY MAP</a><a href="/developers">DEVELOPERS</a><a href="/access">ACCESS NFT</a><a href="/docs">DOCS</a><a href="/economics">ECONOMICS</a><a href="/whitepaper">WHITEPAPER</a><a href="/about">ABOUT</a></nav>
+</div></header>
+
+<main class="wrap"><div class="prose" style="max-width:none">
+<p class="kick">Developers</p><h1>Ship a tool.<br><span>Earn per result.</span></h1>
+<p style="max-width:720px">No billing stack, no distribution grind. List tool, pass sandbox review, get paid after proof verifies.</p>
+</div>
+<section style="padding-top:6px"><div class="steps"><div class="step reveal"><div class="no">01</div><h3>Agent calls one endpoint</h3><p>One MCP endpoint replaces dozens of separate servers. Agent picks tools, sets budget cap, sends task.</p></div><div class="step reveal"><div class="no">02</div><h3>Tool runs in sandbox</h3><p>Developer tools execute isolated, reviewed, rate limited. Inputs and outputs stay structured.</p></div><div class="step reveal"><div class="no">03</div><h3>Proof of completion</h3><p>Result ships with evidence: data snapshot, simulation trace, or signed output hash.</p></div><div class="step reveal"><div class="no">04</div><h3>Payment releases</h3><p>Escrow pays developer only after proof verifies. Failed or empty result means no charge.</p></div></div></section>
+<section><div class="shead reveal"><p class="kick">Manifest builder</p><h2>Describe tool. <span>Get manifest.</span></h2>
+<p>Fill fields, copy or download JSON manifest ready for listing review.</p></div>
+<div class="grid c2">
+<div class="card reveal"><form id="manifestForm">
+<div style="display:grid;gap:16px">
+<div><label class="flabel" for="mfName">Tool name</label><input id="mfName" type="text" value="pool-audit" required></div>
+<div><label class="flabel" for="mfCat">Category</label><select id="mfCat">
+<option value="launch">Launch</option><option value="liquidity" selected>Liquidity</option>
+<option value="data">Data</option><option value="nft">NFT</option></select></div>
+<div><label class="flabel" for="mfDesc">Description</label><textarea id="mfDesc" rows="3">Depth, slippage curve, LP concentration, exit route scoring in one call.</textarea></div>
+<div class="row c2">
+<div><label class="flabel" for="mfPrice">Price per result (USDC)</label><input id="mfPrice" type="text" inputmode="decimal" value="0.25"></div>
+<div><label class="flabel" for="mfProof">Proof type</label><select id="mfProof">
+<option value="data-snapshot">Data snapshot</option><option value="simulation-trace">Simulation trace</option>
+<option value="signed-output">Signed output</option></select></div>
+</div></div></form></div>
+<div class="reveal"><pre class="code" id="manifestOut"></pre>
+<div class="btns" style="margin-top:16px">
+<button class="b1" id="copyManifest" type="button">Copy manifest</button>
+<button class="b2" id="downloadManifest" type="button">Download JSON</button></div>
+<p class="note">Listing review checks sandbox safety, proof quality, pricing clarity before catalog placement.</p></div>
+</div></section>
+<section><div class="shead reveal"><p class="kick">Agent config</p><h2>One endpoint. <span>Every tool.</span></h2></div>
+<pre class="code reveal">{"mcpServers": {"straxis": {"url": "https://mcp.straxis.xyz", "payment": "outcome-paid", "network": "ink"}}}</pre>
+<div class="btns"><button class="b2" type="button" data-copy='{"mcpServers":{"straxis":{"url":"https://mcp.straxis.xyz","payment":"outcome-paid","network":"ink"}}}' data-copy-msg="Config copied">Copy config ⧉</button></div>
+</section></main>
+<footer><div class="wrap">
+<div class="fgrid">
+<div class="fbrand"><a class="logo" href="/"><img src="/img/logo.svg" width="34" height="34" alt="Straxis axis mark"><span>straxis<i>.</i></span></a>
+<p>Outcome-paid MCP marketplace for Ink. Agents pay per proven result, developers earn per completed call.</p></div>
+<div><h4>Project</h4><ul>
+<li><a href="/marketplace">Marketplace</a></li><li><a href="/liquidity">Liquidity Map</a></li>
+<li><a href="/developers">Developers</a></li><li><a href="/access">Access NFT</a></li>
+<li><a href="/economics">Economics</a></li><li><a href="/whitepaper">Whitepaper</a></li></ul></div>
+<div><h4>Legal</h4><ul>
+<li><a href="/about">About</a></li><li><a href="/terms">Terms of Use</a></li>
+<li><a href="/privacy">Privacy Policy</a></li><li><a href="/disclaimer">Disclaimer</a></li>
+<li><a href="/docs">Docs</a></li></ul></div>
+<div><h4>Contracts</h4><ul>
+<li>Network · Ink</li><li>Access NFT · announced before mint</li>
+<li>Escrow · announced before launch</li><li><a href="/llms.txt">llms.txt</a></li>
+<li><a href="/skill.md">Agent skill file</a></li></ul></div>
+</div>
+<div class="fbase"><span>© 2026 Straxis</span><span>straxis.xyz</span><span>Pay per result. Proof before payment.</span></div>
+</div></footer>
+<nav class="bnav"><a href="/" class=""><b>◎</b>Home</a><a href="/marketplace" class=""><b>⬡</b>Tools</a><a href="/liquidity" class=""><b>◉</b>Map</a><a href="/developers" class="on"><b>⌘</b>Build</a><a href="/access" class=""><b>◆</b>Access</a></nav>
+<script src="/js/app-v1.js"></script>
+</body></html>
